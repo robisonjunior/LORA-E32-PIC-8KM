@@ -1,0 +1,592 @@
+[p GLOBOPT AUTOSTATIC IEEE_FLT IEEE_DBL LFSROK EMI_WORD ]
+[d version 1.1 ]
+[d edition pro ]
+[d chip 18F4550 ]
+[d frameptr 4065 ]
+"7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\__lldiv.c
+[v ___lldiv __lldiv `(ul  1 e 4 0 ]
+"7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\aldiv.c
+[v ___aldiv __aldiv `(l  1 e 4 0 ]
+"7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\almod.c
+[v ___almod __almod `(l  1 e 4 0 ]
+"9 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\aodiv.c
+[v ___aodiv __aodiv `(o  1 e 8 0 ]
+"9 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\aomod.c
+[v ___aomod __aomod `(o  1 e 8 0 ]
+"7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\atdiv.c
+[v ___atdiv __atdiv `(m  1 e 3 0 ]
+"7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\atmod.c
+[v ___atmod __atmod `(m  1 e 3 0 ]
+"7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\awdiv.c
+[v ___awdiv __awdiv `(i  1 e 2 0 ]
+"7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\awmod.c
+[v ___awmod __awmod `(i  1 e 2 0 ]
+"4 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\fleq.c
+[v ___fleq __fleq `(b  1 e 0 0 ]
+"62 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\float.c
+[v ___ftpack __ftpack `(f  1 e 4 0 ]
+"86 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\ftadd.c
+[v ___ftadd __ftadd `(f  1 e 4 0 ]
+"54 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\ftdiv.c
+[v ___ftdiv __ftdiv `(f  1 e 4 0 ]
+"62 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\ftmul.c
+[v ___ftmul __ftmul `(f  1 e 4 0 ]
+"19 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\ftsub.c
+[v ___ftsub __ftsub `(f  1 e 4 0 ]
+"7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\llmod.c
+[v ___llmod __llmod `(ul  1 e 4 0 ]
+"9 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lodiv.c
+[v ___lodiv __lodiv `(uo  1 e 8 0 ]
+"9 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lomod.c
+[v ___lomod __lomod `(uo  1 e 8 0 ]
+"7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\ltdiv.c
+[v ___ltdiv __ltdiv `(um  1 e 3 0 ]
+"7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\ltmod.c
+[v ___ltmod __ltmod `(um  1 e 3 0 ]
+"7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwdiv.c
+[v ___lwdiv __lwdiv `(ui  1 e 2 0 ]
+"7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwmod.c
+[v ___lwmod __lwmod `(ui  1 e 2 0 ]
+"10 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\sprcadd.c
+[v ___fladd __fladd `(d  1 e 4 0 ]
+"245
+[v ___flsub __flsub `(d  1 e 4 0 ]
+"11 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\sprcdiv.c
+[v ___fldiv __fldiv `(d  1 e 4 0 ]
+"8 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\sprcmul.c
+[v ___flmul __flmul `(d  1 e 4 0 ]
+"3 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\strcpy.c
+[v _strcpy strcpy `(*.30uc  1 e 2 0 ]
+"15 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\Umul16.c
+[v ___wmul __wmul `(ui  1 e 2 0 ]
+"15 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\Umul24.c
+[v ___tmul __tmul `(um  1 e 3 0 ]
+"15 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\Umul32.c
+[v ___lmul __lmul `(ul  1 e 4 0 ]
+"91 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\Umul64.c
+[v ___omul __omul `(uo  1 e 8 0 ]
+"115 C:\Users\robis\MPLABXProjects\PIC18F4550_LORA_E32\LORA_E32.X\main.c
+[v _I2C_Init I2C_Init `(v  1 e 1 0 ]
+"124
+[v _I2C_Wait I2C_Wait `(v  1 e 1 0 ]
+"128
+[v _I2C_Start I2C_Start `(v  1 e 1 0 ]
+"133
+[v _I2C_Stop I2C_Stop `(v  1 e 1 0 ]
+"138
+[v _I2C_Write I2C_Write `(v  1 e 1 0 ]
+"146
+[v _OLED_Command OLED_Command `(v  1 e 1 0 ]
+"154
+[v _OLED_SetCursor OLED_SetCursor `(v  1 e 1 0 ]
+"160
+[v _OLED_Clear OLED_Clear `(v  1 e 1 0 ]
+"173
+[v _OLED_Init OLED_Init `(v  1 e 1 0 ]
+"194
+[v _OLED_PutChar OLED_PutChar `(v  1 e 1 0 ]
+"209
+[v _OLED_Print OLED_Print `(v  1 e 1 0 ]
+"216
+[v _OLED_DrawAntena OLED_DrawAntena `(v  1 e 1 0 ]
+"235
+[v _UART_Init UART_Init `(v  1 e 1 0 ]
+"256
+[v _ISR ISR `IIH(v  1 e 1 0 ]
+"278
+[v _E32_Init E32_Init `(v  1 e 1 0 ]
+"288
+[v _LoRa_SendText LoRa_SendText `(v  1 e 1 0 ]
+"303
+[v _Tela_Abertura Tela_Abertura `(v  1 e 1 0 ]
+"321
+[v _Tela_Principal Tela_Principal `(v  1 e 1 0 ]
+"330
+[v _Animacao_TX Animacao_TX `(v  1 e 1 0 ]
+"353
+[v _Animacao_RX Animacao_RX `(v  1 e 1 0 ]
+"383
+[v _main main `(v  1 e 1 0 ]
+[s S33 . 1 `uc 1 RB0 1 0 :1:0 
+`uc 1 RB1 1 0 :1:1 
+`uc 1 RB2 1 0 :1:2 
+`uc 1 RB3 1 0 :1:3 
+`uc 1 RB4 1 0 :1:4 
+`uc 1 RB5 1 0 :1:5 
+`uc 1 RB6 1 0 :1:6 
+`uc 1 RB7 1 0 :1:7 
+]
+"2481 C:/Program Files/Microchip/MPLABX/v6.30/packs/Microchip/PIC18Fxxxx_DFP/1.7.171/xc8\pic\include\proc/pic18f4550.h
+[s S488 . 1 `uc 1 INT0 1 0 :1:0 
+`uc 1 INT1 1 0 :1:1 
+`uc 1 INT2 1 0 :1:2 
+`uc 1 . 1 0 :2:3 
+`uc 1 PGM 1 0 :1:5 
+`uc 1 PGC 1 0 :1:6 
+`uc 1 PGD 1 0 :1:7 
+]
+[s S496 . 1 `uc 1 . 1 0 :3:0 
+`uc 1 CCP2_PA2 1 0 :1:3 
+]
+[u S499 . 1 `S33 1 . 1 0 `S488 1 . 1 0 `S496 1 . 1 0 ]
+[v _PORTBbits PORTBbits `VES499  1 e 1 @3969 ]
+[s S408 . 1 `uc 1 RD0 1 0 :1:0 
+`uc 1 RD1 1 0 :1:1 
+`uc 1 RD2 1 0 :1:2 
+`uc 1 RD3 1 0 :1:3 
+`uc 1 RD4 1 0 :1:4 
+`uc 1 RD5 1 0 :1:5 
+`uc 1 RD6 1 0 :1:6 
+`uc 1 RD7 1 0 :1:7 
+]
+"2734
+[s S568 . 1 `uc 1 SPP0 1 0 :1:0 
+`uc 1 SPP1 1 0 :1:1 
+`uc 1 SPP2 1 0 :1:2 
+`uc 1 SPP3 1 0 :1:3 
+`uc 1 SPP4 1 0 :1:4 
+`uc 1 SPP5 1 0 :1:5 
+`uc 1 SPP6 1 0 :1:6 
+`uc 1 SPP7 1 0 :1:7 
+]
+[s S577 . 1 `uc 1 . 1 0 :7:0 
+`uc 1 SS2 1 0 :1:7 
+]
+[u S580 . 1 `S408 1 . 1 0 `S568 1 . 1 0 `S577 1 . 1 0 ]
+[v _PORTDbits PORTDbits `VES580  1 e 1 @3971 ]
+[s S439 . 1 `uc 1 LATD0 1 0 :1:0 
+`uc 1 LATD1 1 0 :1:1 
+`uc 1 LATD2 1 0 :1:2 
+`uc 1 LATD3 1 0 :1:3 
+`uc 1 LATD4 1 0 :1:4 
+`uc 1 LATD5 1 0 :1:5 
+`uc 1 LATD6 1 0 :1:6 
+`uc 1 LATD7 1 0 :1:7 
+]
+"3288
+[s S448 . 1 `uc 1 LD0 1 0 :1:0 
+`uc 1 LD1 1 0 :1:1 
+`uc 1 LD2 1 0 :1:2 
+`uc 1 LD3 1 0 :1:3 
+`uc 1 LD4 1 0 :1:4 
+`uc 1 LD5 1 0 :1:5 
+`uc 1 LD6 1 0 :1:6 
+`uc 1 LD7 1 0 :1:7 
+]
+[u S457 . 1 `S439 1 . 1 0 `S448 1 . 1 0 ]
+[v _LATDbits LATDbits `VES457  1 e 1 @3980 ]
+[s S24 . 1 `uc 1 TRISB0 1 0 :1:0 
+`uc 1 TRISB1 1 0 :1:1 
+`uc 1 TRISB2 1 0 :1:2 
+`uc 1 TRISB3 1 0 :1:3 
+`uc 1 TRISB4 1 0 :1:4 
+`uc 1 TRISB5 1 0 :1:5 
+`uc 1 TRISB6 1 0 :1:6 
+`uc 1 TRISB7 1 0 :1:7 
+]
+"3655
+[u S42 . 1 `S24 1 . 1 0 `S33 1 . 1 0 ]
+[v _TRISBbits TRISBbits `VES42  1 e 1 @3987 ]
+[s S96 . 1 `uc 1 TRISC0 1 0 :1:0 
+`uc 1 TRISC1 1 0 :1:1 
+`uc 1 TRISC2 1 0 :1:2 
+`uc 1 . 1 0 :3:3 
+`uc 1 TRISC6 1 0 :1:6 
+`uc 1 TRISC7 1 0 :1:7 
+]
+"3873
+[s S103 . 1 `uc 1 RC0 1 0 :1:0 
+`uc 1 RC1 1 0 :1:1 
+`uc 1 RC2 1 0 :1:2 
+`uc 1 . 1 0 :3:3 
+`uc 1 RC6 1 0 :1:6 
+`uc 1 RC7 1 0 :1:7 
+]
+[u S110 . 1 `S96 1 . 1 0 `S103 1 . 1 0 ]
+[v _TRISCbits TRISCbits `VES110  1 e 1 @3988 ]
+[s S399 . 1 `uc 1 TRISD0 1 0 :1:0 
+`uc 1 TRISD1 1 0 :1:1 
+`uc 1 TRISD2 1 0 :1:2 
+`uc 1 TRISD3 1 0 :1:3 
+`uc 1 TRISD4 1 0 :1:4 
+`uc 1 TRISD5 1 0 :1:5 
+`uc 1 TRISD6 1 0 :1:6 
+`uc 1 TRISD7 1 0 :1:7 
+]
+"4031
+[u S417 . 1 `S399 1 . 1 0 `S408 1 . 1 0 ]
+[v _TRISDbits TRISDbits `VES417  1 e 1 @3989 ]
+[s S315 . 1 `uc 1 TMR1IE 1 0 :1:0 
+`uc 1 TMR2IE 1 0 :1:1 
+`uc 1 CCP1IE 1 0 :1:2 
+`uc 1 SSPIE 1 0 :1:3 
+`uc 1 TXIE 1 0 :1:4 
+`uc 1 RCIE 1 0 :1:5 
+`uc 1 ADIE 1 0 :1:6 
+`uc 1 SPPIE 1 0 :1:7 
+]
+"4406
+[s S324 . 1 `uc 1 . 1 0 :4:0 
+`uc 1 TX1IE 1 0 :1:4 
+`uc 1 RC1IE 1 0 :1:5 
+`uc 1 . 1 0 :1:6 
+`uc 1 PSPIE 1 0 :1:7 
+]
+[u S330 . 1 `S315 1 . 1 0 `S324 1 . 1 0 ]
+[v _PIE1bits PIE1bits `VES330  1 e 1 @3997 ]
+[s S281 . 1 `uc 1 TMR1IF 1 0 :1:0 
+`uc 1 TMR2IF 1 0 :1:1 
+`uc 1 CCP1IF 1 0 :1:2 
+`uc 1 SSPIF 1 0 :1:3 
+`uc 1 TXIF 1 0 :1:4 
+`uc 1 RCIF 1 0 :1:5 
+`uc 1 ADIF 1 0 :1:6 
+`uc 1 SPPIF 1 0 :1:7 
+]
+"4490
+[s S290 . 1 `uc 1 . 1 0 :4:0 
+`uc 1 TX1IF 1 0 :1:4 
+`uc 1 RC1IF 1 0 :1:5 
+`uc 1 . 1 0 :1:6 
+`uc 1 PSPIF 1 0 :1:7 
+]
+[u S296 . 1 `S281 1 . 1 0 `S290 1 . 1 0 ]
+[v _PIR1bits PIR1bits `VES296  1 e 1 @3998 ]
+[s S227 . 1 `uc 1 RX9D 1 0 :1:0 
+`uc 1 OERR 1 0 :1:1 
+`uc 1 FERR 1 0 :1:2 
+`uc 1 ADDEN 1 0 :1:3 
+`uc 1 CREN 1 0 :1:4 
+`uc 1 SREN 1 0 :1:5 
+`uc 1 RX9 1 0 :1:6 
+`uc 1 SPEN 1 0 :1:7 
+]
+"4975
+[s S236 . 1 `uc 1 . 1 0 :3:0 
+`uc 1 ADEN 1 0 :1:3 
+]
+[s S239 . 1 `uc 1 . 1 0 :5:0 
+`uc 1 SRENA 1 0 :1:5 
+]
+[s S242 . 1 `uc 1 . 1 0 :6:0 
+`uc 1 RC8_9 1 0 :1:6 
+]
+[s S245 . 1 `uc 1 . 1 0 :6:0 
+`uc 1 RC9 1 0 :1:6 
+]
+[s S248 . 1 `uc 1 RCD8 1 0 :1:0 
+]
+[u S250 . 1 `S227 1 . 1 0 `S236 1 . 1 0 `S239 1 . 1 0 `S242 1 . 1 0 `S245 1 . 1 0 `S248 1 . 1 0 ]
+[v _RCSTAbits RCSTAbits `VES250  1 e 1 @4011 ]
+[s S128 . 1 `uc 1 TX9D 1 0 :1:0 
+`uc 1 TRMT 1 0 :1:1 
+`uc 1 BRGH 1 0 :1:2 
+`uc 1 SENDB 1 0 :1:3 
+`uc 1 SYNC 1 0 :1:4 
+`uc 1 TXEN 1 0 :1:5 
+`uc 1 TX9 1 0 :1:6 
+`uc 1 CSRC 1 0 :1:7 
+]
+"5183
+[s S137 . 1 `uc 1 TX9D1 1 0 :1:0 
+`uc 1 TRMT1 1 0 :1:1 
+`uc 1 BRGH1 1 0 :1:2 
+`uc 1 SENDB1 1 0 :1:3 
+`uc 1 SYNC1 1 0 :1:4 
+`uc 1 TXEN1 1 0 :1:5 
+`uc 1 TX91 1 0 :1:6 
+`uc 1 CSRC1 1 0 :1:7 
+]
+[s S146 . 1 `uc 1 . 1 0 :6:0 
+`uc 1 TX8_9 1 0 :1:6 
+]
+[s S149 . 1 `uc 1 TXD8 1 0 :1:0 
+]
+[u S151 . 1 `S128 1 . 1 0 `S137 1 . 1 0 `S146 1 . 1 0 `S149 1 . 1 0 ]
+[v _TXSTAbits TXSTAbits `VES151  1 e 1 @4012 ]
+"5400
+[v _TXREG TXREG `VEuc  1 e 1 @4013 ]
+"5412
+[v _RCREG RCREG `VEuc  1 e 1 @4014 ]
+"5424
+[v _SPBRG SPBRG `VEuc  1 e 1 @4015 ]
+[s S180 . 1 `uc 1 ABDEN 1 0 :1:0 
+`uc 1 WUE 1 0 :1:1 
+`uc 1 . 1 0 :1:2 
+`uc 1 BRG16 1 0 :1:3 
+`uc 1 TXCKP 1 0 :1:4 
+`uc 1 RXDTP 1 0 :1:5 
+`uc 1 RCIDL 1 0 :1:6 
+`uc 1 ABDOVF 1 0 :1:7 
+]
+"6096
+[s S189 . 1 `uc 1 . 1 0 :4:0 
+`uc 1 SCKP 1 0 :1:4 
+`uc 1 . 1 0 :1:5 
+`uc 1 RCMT 1 0 :1:6 
+]
+[s S194 . 1 `uc 1 . 1 0 :5:0 
+`uc 1 RXCKP 1 0 :1:5 
+]
+[s S197 . 1 `uc 1 . 1 0 :1:0 
+`uc 1 W4E 1 0 :1:1 
+]
+[u S200 . 1 `S180 1 . 1 0 `S189 1 . 1 0 `S194 1 . 1 0 `S197 1 . 1 0 ]
+[v _BAUDCONbits BAUDCONbits `VES200  1 e 1 @4024 ]
+"6579
+[v _ADCON1 ADCON1 `VEuc  1 e 1 @4033 ]
+"6804
+[v _SSPCON2 SSPCON2 `VEuc  1 e 1 @4037 ]
+[s S68 . 1 `uc 1 SEN 1 0 :1:0 
+`uc 1 RSEN 1 0 :1:1 
+`uc 1 PEN 1 0 :1:2 
+`uc 1 RCEN 1 0 :1:3 
+`uc 1 ACKEN 1 0 :1:4 
+`uc 1 ACKDT 1 0 :1:5 
+`uc 1 ACKSTAT 1 0 :1:6 
+`uc 1 GCEN 1 0 :1:7 
+]
+"6821
+[u S77 . 1 `S68 1 . 1 0 ]
+[v _SSPCON2bits SSPCON2bits `VES77  1 e 1 @4037 ]
+"6866
+[v _SSPCON1 SSPCON1 `VEuc  1 e 1 @4038 ]
+"6936
+[v _SSPSTAT SSPSTAT `VEuc  1 e 1 @4039 ]
+"7184
+[v _SSPADD SSPADD `VEuc  1 e 1 @4040 ]
+"7191
+[v _SSPBUF SSPBUF `VEuc  1 e 1 @4041 ]
+"7984
+[v _OSCCON OSCCON `VEuc  1 e 1 @4051 ]
+[s S526 . 1 `uc 1 SCS 1 0 :2:0 
+`uc 1 IOFS 1 0 :1:2 
+`uc 1 OSTS 1 0 :1:3 
+`uc 1 IRCF 1 0 :3:4 
+`uc 1 IDLEN 1 0 :1:7 
+]
+"8007
+[s S532 . 1 `uc 1 SCS0 1 0 :1:0 
+`uc 1 SCS1 1 0 :1:1 
+`uc 1 FLTS 1 0 :1:2 
+`uc 1 . 1 0 :1:3 
+`uc 1 IRCF0 1 0 :1:4 
+`uc 1 IRCF1 1 0 :1:5 
+`uc 1 IRCF2 1 0 :1:6 
+]
+[u S540 . 1 `S526 1 . 1 0 `S532 1 . 1 0 ]
+[v _OSCCONbits OSCCONbits `VES540  1 e 1 @4051 ]
+[s S349 . 1 `uc 1 RBIF 1 0 :1:0 
+`uc 1 INT0IF 1 0 :1:1 
+`uc 1 TMR0IF 1 0 :1:2 
+`uc 1 RBIE 1 0 :1:3 
+`uc 1 INT0IE 1 0 :1:4 
+`uc 1 TMR0IE 1 0 :1:5 
+`uc 1 PEIE_GIEL 1 0 :1:6 
+`uc 1 GIE_GIEH 1 0 :1:7 
+]
+"8612
+[s S358 . 1 `uc 1 . 1 0 :1:0 
+`uc 1 INT0F 1 0 :1:1 
+`uc 1 T0IF 1 0 :1:2 
+`uc 1 . 1 0 :1:3 
+`uc 1 INT0E 1 0 :1:4 
+`uc 1 T0IE 1 0 :1:5 
+`uc 1 PEIE 1 0 :1:6 
+`uc 1 GIE 1 0 :1:7 
+]
+[s S367 . 1 `uc 1 . 1 0 :6:0 
+`uc 1 GIEL 1 0 :1:6 
+`uc 1 GIEH 1 0 :1:7 
+]
+[u S371 . 1 `S349 1 . 1 0 `S358 1 . 1 0 `S367 1 . 1 0 ]
+[v _INTCONbits INTCONbits `VES371  1 e 1 @4082 ]
+"35 C:\Users\robis\MPLABXProjects\PIC18F4550_LORA_E32\LORA_E32.X\main.c
+[v _rx_buffer rx_buffer `VE[24]uc  1 e 24 0 ]
+"36
+[v _rx_index rx_index `VEuc  1 e 1 0 ]
+"37
+[v _msg_recebida msg_recebida `VEuc  1 e 1 0 ]
+"42
+[v _FONT5x7 FONT5x7 `C[59][5]uc  1 e 295 0 ]
+"105
+[v _ICON_ANTENA_TOP ICON_ANTENA_TOP `C[16]uc  1 e 16 0 ]
+"108
+[v _ICON_ANTENA_BOT ICON_ANTENA_BOT `C[16]uc  1 e 16 0 ]
+"383
+[v _main main `(v  1 e 1 0 ]
+{
+"403
+[v main@msg_tx msg_tx `[20]uc  1 a 20 19 ]
+"402
+[v main@contador contador `uc  1 a 1 39 ]
+"432
+} 0
+"3 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\strcpy.c
+[v _strcpy strcpy `(*.30uc  1 e 2 0 ]
+{
+"5
+[v strcpy@d d `*.30uc  1 a 1 6 ]
+"3
+[v strcpy@dest dest `*.30uc  1 p 1 3 ]
+[v strcpy@src src `*.32Cuc  1 p 2 4 ]
+"8
+} 0
+"7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\awmod.c
+[v ___awmod __awmod `(i  1 e 2 0 ]
+{
+"10
+[v ___awmod@sign sign `uc  1 a 1 8 ]
+[v ___awmod@counter counter `uc  1 a 1 7 ]
+"7
+[v ___awmod@dividend dividend `i  1 p 2 3 ]
+[v ___awmod@divisor divisor `i  1 p 2 5 ]
+"34
+} 0
+"235 C:\Users\robis\MPLABXProjects\PIC18F4550_LORA_E32\LORA_E32.X\main.c
+[v _UART_Init UART_Init `(v  1 e 1 0 ]
+{
+"254
+} 0
+"303
+[v _Tela_Abertura Tela_Abertura `(v  1 e 1 0 ]
+{
+"319
+} 0
+"173
+[v _OLED_Init OLED_Init `(v  1 e 1 0 ]
+{
+"192
+} 0
+"288
+[v _LoRa_SendText LoRa_SendText `(v  1 e 1 0 ]
+{
+[v LoRa_SendText@texto texto `*.30Cuc  1 p 1 3 ]
+"298
+} 0
+"115
+[v _I2C_Init I2C_Init `(v  1 e 1 0 ]
+{
+"122
+} 0
+"278
+[v _E32_Init E32_Init `(v  1 e 1 0 ]
+{
+"286
+} 0
+"330
+[v _Animacao_TX Animacao_TX `(v  1 e 1 0 ]
+{
+"339
+[v Animacao_TX@ciclo ciclo `uc  1 a 1 17 ]
+"330
+[v Animacao_TX@palavra palavra `*.30Cuc  1 p 1 14 ]
+"351
+} 0
+"353
+[v _Animacao_RX Animacao_RX `(v  1 e 1 0 ]
+{
+"362
+[v Animacao_RX@ciclo ciclo `uc  1 a 1 17 ]
+"353
+[v Animacao_RX@palavra palavra `*.30Cuc  1 p 1 14 ]
+"378
+} 0
+"321
+[v _Tela_Principal Tela_Principal `(v  1 e 1 0 ]
+{
+"328
+} 0
+"209
+[v _OLED_Print OLED_Print `(v  1 e 1 0 ]
+{
+[v OLED_Print@page page `uc  1 p 1 wreg ]
+[v OLED_Print@page page `uc  1 p 1 wreg ]
+[v OLED_Print@col col `uc  1 p 1 10 ]
+[v OLED_Print@str str `*.35Cuc  1 p 2 11 ]
+[v OLED_Print@page page `uc  1 p 1 13 ]
+"214
+} 1
+"194
+[v _OLED_PutChar OLED_PutChar `(v  1 e 1 0 ]
+{
+[v OLED_PutChar@c c `uc  1 p 1 wreg ]
+"202
+[v OLED_PutChar@i i `uc  1 a 1 8 ]
+"197
+[v OLED_PutChar@idx idx `uc  1 a 1 7 ]
+"194
+[v OLED_PutChar@c c `uc  1 p 1 wreg ]
+[v OLED_PutChar@c c `uc  1 p 1 9 ]
+"207
+} 1
+"216
+[v _OLED_DrawAntena OLED_DrawAntena `(v  1 e 1 0 ]
+{
+[v OLED_DrawAntena@page page `uc  1 p 1 wreg ]
+"228
+[v OLED_DrawAntena@i_670 i `uc  1 a 1 11 ]
+"221
+[v OLED_DrawAntena@i i `uc  1 a 1 10 ]
+"216
+[v OLED_DrawAntena@page page `uc  1 p 1 wreg ]
+[v OLED_DrawAntena@col col `uc  1 p 1 8 ]
+[v OLED_DrawAntena@page page `uc  1 p 1 9 ]
+"230
+} 1
+"160
+[v _OLED_Clear OLED_Clear `(v  1 e 1 0 ]
+{
+"166
+[v OLED_Clear@col col `uc  1 a 1 8 ]
+"161
+[v OLED_Clear@page page `uc  1 a 1 9 ]
+"171
+} 0
+"154
+[v _OLED_SetCursor OLED_SetCursor `(v  1 e 1 0 ]
+{
+[v OLED_SetCursor@page page `uc  1 p 1 wreg ]
+[v OLED_SetCursor@page page `uc  1 p 1 wreg ]
+[v OLED_SetCursor@col col `uc  1 p 1 6 ]
+[v OLED_SetCursor@page page `uc  1 p 1 7 ]
+"158
+} 1
+"146
+[v _OLED_Command OLED_Command `(v  1 e 1 0 ]
+{
+[v OLED_Command@cmd cmd `uc  1 p 1 wreg ]
+[v OLED_Command@cmd cmd `uc  1 p 1 wreg ]
+[v OLED_Command@cmd cmd `uc  1 p 1 5 ]
+"152
+} 1
+"138
+[v _I2C_Write I2C_Write `(v  1 e 1 0 ]
+{
+[v I2C_Write@data data `uc  1 p 1 wreg ]
+[v I2C_Write@data data `uc  1 p 1 wreg ]
+[v I2C_Write@data data `uc  1 p 1 4 ]
+"141
+} 1
+"133
+[v _I2C_Stop I2C_Stop `(v  1 e 1 0 ]
+{
+"136
+} 0
+"128
+[v _I2C_Start I2C_Start `(v  1 e 1 0 ]
+{
+"131
+} 0
+"124
+[v _I2C_Wait I2C_Wait `(v  1 e 1 0 ]
+{
+"126
+} 0
+"256
+[v _ISR ISR `IIH(v  1 e 1 0 ]
+{
+"258
+[v ISR@c c `uc  1 a 1 2 ]
+"276
+} 0
